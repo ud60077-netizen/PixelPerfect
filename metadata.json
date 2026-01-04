@@ -1,0 +1,5 @@
+{
+  "name": "PixelPerfect AI Resizer",
+  "description": "A professional-grade image resizing and generative editing application. Features client-side precision resizing and AI-powered image transformation using Google Gemini.",
+  "requestFramePermissions": []
+}
